@@ -11,7 +11,7 @@ const config: RFCConfig = {
   description: 'Technical standards and improvement proposals for the Lux Network blockchain ecosystem.',
 
   baseUrl: 'https://lps.lux.network',
-  repoUrl: 'https://github.com/luxfi/lps',
+  repoUrl: 'https://github.com/luxdao/lps',
   forumUrl: 'https://lux.forum',
   helpUrl: 'https://lux.help',
 

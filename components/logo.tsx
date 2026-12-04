@@ -1,7 +1,7 @@
 'use client';
 
 import config from '@/rfc.config';
-import { getColorSVG, getWhiteSVG, getMonoSVG } from '@luxfi/logo';
+import { getColorSVG, getWhiteSVG, getMonoSVG } from '@luxdao/logo';
 
 interface LogoProps {
   size?: number;

@@ -93,7 +93,7 @@ const ogImageJsx = {
                   marginBottom: 32,
                 },
                 children: [
-                  // Triangle logo (downward-pointing per @luxfi/logo)
+                  // Triangle logo (downward-pointing per @luxdao/logo)
                   {
                     type: 'svg',
                     props: {

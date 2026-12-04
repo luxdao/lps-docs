@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/lps-docs",
+  "name": "@luxdao/lps-docs",
   "version": "1.0.0",
   "private": true,
   "description": "Lux Proposals Documentation",
@@ -13,7 +13,7 @@
   "dependencies": {
     "@fontsource/inter": "^5.2.8",
     "@hanzo/docs": "^17.0.4",
-    "@luxfi/logo": "^1.0.0",
+    "@luxdao/logo": "^1.0.0",
     "@hanzo/ui": "^8.27.7",
     "@radix-ui/react-dialog": "^1.1.15",
     "@radix-ui/react-slot": "^1.2.4",
